@@ -1,5 +1,6 @@
 ## Health tourism in india
-[treatment in india](https://www.freedoctorhelpline.com/wp-content/uploads/2016/06/medical-toursim-banner.jpg)
+
+[treatment in india]![Health treatment in India](https://www.freedoctorhelpline.com/wp-content/uploads/2016/06/medical-toursim-banner.jpg))
 [Medical Tourism in India](https://www.freedoctorhelpline.com/medical-tourism/) is a developing practice under which people travels to another country for the purpose of obtaining medical treatment and rehabilitation in that country.
  India has become a prime spot for people seeking Quality medical treatment. Most common treatments are Knee transplant, Liver Transplant, Kidney Transplant, IVF, etc.
 
